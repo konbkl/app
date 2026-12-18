@@ -1,0 +1,2104 @@
+[
+ {
+  "id": "srv-1",
+  "name": "Netflix Premium 4K UHD",
+  "shortCode": "NF",
+  "category": "entertainment",
+  "categoryLabel": "Entertainment & OTT",
+  "tagline": "Ultra HD 4K streaming on 4 screens with spatial audio and private PIN profile.",
+  "brandColor": "#E50914",
+  "originalPrice": 649,
+  "dealPrice": 199,
+  "discountPercent": 69,
+  "duration": "1 Month",
+  "stock": 42,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": true,
+  "featured": true,
+  "demoAvailable": true,
+  "rating": 4.9,
+  "reviewsCount": 384,
+  "replacementPolicy": "Instant 24-hour replacement if profile access fails. No questions asked.",
+  "terms": "Single profile usage on 1 device at a time. Do not alter master account credentials or change plan.",
+  "specs": [
+   {
+    "label": "Quality",
+    "value": "4K Ultra HD + HDR"
+   },
+   {
+    "label": "Screen",
+    "value": "1 Private Screen with PIN"
+   },
+   {
+    "label": "Platform",
+    "value": "TV, Laptop, Phone, Tablet"
+   },
+   {
+    "label": "Delivery",
+    "value": "Instant within 60 seconds"
+   },
+   {
+    "label": "Validity",
+    "value": "30 Days Full Guaranteed"
+   }
+  ],
+  "silvexProductId": null,
+  "silvexPriceUsd": null
+ },
+ {
+  "id": "srv-2",
+  "name": "YouTube Premium + Music",
+  "shortCode": "YT",
+  "category": "entertainment",
+  "categoryLabel": "Entertainment & OTT",
+  "tagline": "Ad-free streaming, background play, offline downloads and YouTube Music included on your own Gmail.",
+  "brandColor": "#FF0000",
+  "originalPrice": 80,
+  "dealPrice": 50,
+  "discountPercent": 38,
+  "duration": "3 Months",
+  "stock": 85,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": true,
+  "featured": true,
+  "demoAvailable": false,
+  "rating": 5,
+  "reviewsCount": 512,
+  "replacementPolicy": "Direct family group invite to your personal Gmail. 100% genuine activation.",
+  "terms": "Your Google account must not have switched family groups in the past 12 months.",
+  "specs": [
+   {
+    "label": "Activation",
+    "value": "Your Own Existing Gmail"
+   },
+   {
+    "label": "Ads",
+    "value": "Zero Advertisements"
+   },
+   {
+    "label": "Music",
+    "value": "YouTube Music Premium Included"
+   },
+   {
+    "label": "Features",
+    "value": "Background Play & Offline Save"
+   }
+  ],
+  "silvexProductId": "-0mvt6s4rh006w20bmt4",
+  "silvexPriceUsd": 0.4
+ },
+ {
+  "id": "srv-3",
+  "name": "JioHotstar Premium Super",
+  "shortCode": "JP",
+  "category": "entertainment",
+  "categoryLabel": "Entertainment & OTT",
+  "tagline": "Live cricket, HBO, Disney specials, Marvel blockbuster movies & 4K streaming.",
+  "brandColor": "#0C2072",
+  "originalPrice": 48,
+  "dealPrice": 30,
+  "discountPercent": 38,
+  "duration": "1 Month",
+  "stock": 120,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": true,
+  "featured": true,
+  "demoAvailable": true,
+  "rating": 4.8,
+  "reviewsCount": 290,
+  "replacementPolicy": "Fast OTP login or pre-activated phone ID with 30-day warranty.",
+  "terms": "Valid on Mobile and Smart TV.",
+  "specs": [
+   {
+    "label": "Resolution",
+    "value": "Up to 4K Dolby Vision"
+   },
+   {
+    "label": "Live Sports",
+    "value": "IPL, ICC, EPL & F1"
+   },
+   {
+    "label": "Devices",
+    "value": "Up to 2 Devices simultaneous"
+   }
+  ],
+  "silvexProductId": "-0mvcgfwlv004sgdr2dl",
+  "silvexPriceUsd": 0.24
+ },
+ {
+  "id": "srv-4",
+  "name": "Amazon Prime Video Premium",
+  "shortCode": "AP",
+  "category": "entertainment",
+  "categoryLabel": "Entertainment & OTT",
+  "tagline": "Exclusive global Prime originals, latest theatrical movie releases and 4K HDR playback.",
+  "brandColor": "#00A8E1",
+  "originalPrice": 299,
+  "dealPrice": 89,
+  "discountPercent": 70,
+  "duration": "1 Month",
+  "stock": 35,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": true,
+  "featured": true,
+  "demoAvailable": false,
+  "rating": 4.8,
+  "reviewsCount": 215,
+  "replacementPolicy": "Dedicated profile credentials delivered immediately.",
+  "terms": "Do not edit account address, payment methods or password.",
+  "specs": [
+   {
+    "label": "Streams",
+    "value": "1 Screen HD / UHD"
+   },
+   {
+    "label": "Audio",
+    "value": "Dolby Atmos Surround"
+   },
+   {
+    "label": "Delivery",
+    "value": "Instant delivery in Orders"
+   }
+  ],
+  "silvexProductId": null,
+  "silvexPriceUsd": null
+ },
+ {
+  "id": "srv-5",
+  "name": "Spotify Premium Individual",
+  "shortCode": "SP",
+  "category": "music",
+  "categoryLabel": "Music & Audio",
+  "tagline": "Unlimited offline skips, extreme 320kbps audio quality, zero audio ads & multi-device sync.",
+  "brandColor": "#1DB954",
+  "originalPrice": 46,
+  "dealPrice": 29,
+  "discountPercent": 37,
+  "duration": "3 Months",
+  "stock": 60,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": true,
+  "featured": true,
+  "demoAvailable": true,
+  "rating": 4.9,
+  "reviewsCount": 420,
+  "replacementPolicy": "Direct account upgrade or new fresh private credentials with full warranty.",
+  "terms": "Works on iOS, Android, Desktop, Web Player and Smart Speakers.",
+  "specs": [
+   {
+    "label": "Quality",
+    "value": "320 kbps Very High"
+   },
+   {
+    "label": "Downloads",
+    "value": "Up to 10,000 Songs Offline"
+   },
+   {
+    "label": "Ads",
+    "value": "100% Ad-Free Audio"
+   }
+  ],
+  "silvexProductId": "-0mw3q4eeg00jj0p6hy6",
+  "silvexPriceUsd": 0.09
+ },
+ {
+  "id": "srv-6",
+  "name": "ChatGPT Plus (GPT-4o & Canvas)",
+  "shortCode": "GPT",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "Access OpenAI flagship GPT-4o, DALL-E 3 image generation, code interpreter and deep research canvas.",
+  "brandColor": "#10A37F",
+  "originalPrice": 1999,
+  "dealPrice": 399,
+  "discountPercent": 80,
+  "duration": "1 Month",
+  "stock": 28,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": true,
+  "featured": true,
+  "demoAvailable": true,
+  "rating": 4.95,
+  "reviewsCount": 310,
+  "replacementPolicy": "Fast replacement if access is revoked during the 30-day window.",
+  "terms": "Shared or dedicated workspace seat with full GPT-4o capabilities.",
+  "specs": [
+   {
+    "label": "Model",
+    "value": "GPT-4o, Canvas, o1 reasoning"
+   },
+   {
+    "label": "Tools",
+    "value": "DALL-E 3, Browsing, Advanced Data"
+   },
+   {
+    "label": "Priority",
+    "value": "High Speed Peak Availability"
+   }
+  ],
+  "silvexProductId": "-0mvcgfwlv004sgdr2dl",
+  "silvexPriceUsd": 0.24
+ },
+ {
+  "id": "srv-7",
+  "name": "Canva Pro Lifetime / 1 Year",
+  "shortCode": "CP",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "100M+ premium stock assets, Magic Studio AI, Brand Kits, background remover & unlimited storage.",
+  "brandColor": "#00C4CC",
+  "originalPrice": 999,
+  "dealPrice": 149,
+  "discountPercent": 85,
+  "duration": "1 Year",
+  "stock": 150,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": true,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 460,
+  "replacementPolicy": "Official edu/enterprise team invite sent directly to your existing Canva email.",
+  "terms": "Private designs stay 100% private. No admin can see your personal projects.",
+  "specs": [
+   {
+    "label": "Access",
+    "value": "Your Own Personal Account"
+   },
+   {
+    "label": "Stock Assets",
+    "value": "100+ Million Premium Elements"
+   },
+   {
+    "label": "AI Features",
+    "value": "Magic Eraser, Resize & Animate"
+   }
+  ],
+  "silvexProductId": null,
+  "silvexPriceUsd": null
+ },
+ {
+  "id": "srv-8",
+  "name": "Sony LIV Premium",
+  "shortCode": "SL",
+  "category": "entertainment",
+  "categoryLabel": "Entertainment & OTT",
+  "tagline": "UEFA Champions League, WWE Network live, MasterChef & acclaimed Indian web series.",
+  "brandColor": "#1A56DB",
+  "originalPrice": 299,
+  "dealPrice": 69,
+  "discountPercent": 77,
+  "duration": "1 Month",
+  "stock": 40,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.6,
+  "reviewsCount": 140,
+  "replacementPolicy": "Instant credentials with replacement warranty.",
+  "terms": "1 device login supported.",
+  "specs": [
+   {
+    "label": "Sports",
+    "value": "UEFA, WWE, Tennis Grand Slams"
+   },
+   {
+    "label": "Quality",
+    "value": "Full HD 1080p"
+   }
+  ],
+  "silvexProductId": null,
+  "silvexPriceUsd": null
+ },
+ {
+  "id": "srv-9",
+  "name": "ZEE5 Premium All-Access",
+  "shortCode": "ZP",
+  "category": "entertainment",
+  "categoryLabel": "Entertainment & OTT",
+  "tagline": "Over 4,500+ movies, 200+ originals and regional blockbuster cinema in 12 languages.",
+  "brandColor": "#9333EA",
+  "originalPrice": 199,
+  "dealPrice": 49,
+  "discountPercent": 75,
+  "duration": "1 Month",
+  "stock": 55,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.5,
+  "reviewsCount": 98,
+  "replacementPolicy": "Full warranty for subscription tenure.",
+  "terms": "Support mobile, tablet, and smart TV.",
+  "specs": [
+   {
+    "label": "Languages",
+    "value": "Hindi, Tamil, Telugu, Bangla +8"
+   },
+   {
+    "label": "Screens",
+    "value": "2 Simultaneous Screens"
+   }
+  ],
+  "silvexProductId": null,
+  "silvexPriceUsd": null
+ },
+ {
+  "id": "srv-10",
+  "name": "Discord Nitro (2 Boosts Included)",
+  "shortCode": "DN",
+  "category": "gaming",
+  "categoryLabel": "Gaming & Social",
+  "tagline": "500MB file uploads, custom emoji anywhere, HD 4K 60fps streaming, 2 free server boosts.",
+  "brandColor": "#5865F2",
+  "originalPrice": 899,
+  "dealPrice": 199,
+  "discountPercent": 78,
+  "duration": "1 Month",
+  "stock": 30,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": true,
+  "featured": true,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 275,
+  "replacementPolicy": "Direct gift link or activation code.",
+  "terms": "Requires account with no active Nitro subscription.",
+  "specs": [
+   {
+    "label": "Upload Size",
+    "value": "500MB Mega File Share"
+   },
+   {
+    "label": "Server Boosts",
+    "value": "2 Included Boosts + 30% Off"
+   },
+   {
+    "label": "Streaming",
+    "value": "Source 4K 60FPS Screen Share"
+   }
+  ],
+  "silvexProductId": "-0mvt6s4rh006w20bmt4",
+  "silvexPriceUsd": 0.4
+ },
+ {
+  "id": "srv-11",
+  "name": "NordVPN Complete Security Pass",
+  "shortCode": "NV",
+  "category": "vpn",
+  "categoryLabel": "VPN & Security",
+  "tagline": "Ultra-fast encrypted servers in 111 countries, Threat Protection anti-malware and dark web monitor.",
+  "brandColor": "#0052FF",
+  "originalPrice": 499,
+  "dealPrice": 129,
+  "discountPercent": 74,
+  "duration": "1 Year",
+  "stock": 25,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": true,
+  "rating": 4.85,
+  "reviewsCount": 160,
+  "replacementPolicy": "Private credential license with 1-year replacement warranty.",
+  "terms": "Up to 3 simultaneous devices permitted.",
+  "specs": [
+   {
+    "label": "Servers",
+    "value": "6,400+ High Speed Servers"
+   },
+   {
+    "label": "Features",
+    "value": "Kill Switch, Meshnet, Ad Blocker"
+   },
+   {
+    "label": "Platforms",
+    "value": "Windows, Mac, iOS, Android, Linux"
+   }
+  ],
+  "silvexProductId": null,
+  "silvexPriceUsd": null
+ },
+ {
+  "id": "srv-12",
+  "name": "Xbox Game Pass Ultimate",
+  "shortCode": "XG",
+  "category": "gaming",
+  "categoryLabel": "Gaming & Social",
+  "tagline": "Hundreds of high-quality games on PC, console & cloud, EA Play membership and day-one releases.",
+  "brandColor": "#107C10",
+  "originalPrice": 849,
+  "dealPrice": 249,
+  "discountPercent": 71,
+  "duration": "1 Month",
+  "stock": 18,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.8,
+  "reviewsCount": 190,
+  "replacementPolicy": "Direct Redeem code or fresh account.",
+  "terms": "Redeemable globally or via VPN setup as instructed.",
+  "specs": [
+   {
+    "label": "Included",
+    "value": "Xbox Live Gold, EA Play, Cloud Play"
+   },
+   {
+    "label": "Titles",
+    "value": "Call of Duty, Forza, Starfield"
+   }
+  ],
+  "silvexProductId": null,
+  "silvexPriceUsd": null
+ },
+ {
+  "id": "srv-silvex--0mvkpqkma00lpgqeh3s",
+  "name": "MUSE AI — 1B TOKENS",
+  "shortCode": "MA",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "📝 Muse AI – 1 Billion Tokens (NW)",
+  "brandColor": "#6366F1",
+  "originalPrice": 72,
+  "dealPrice": 45,
+  "discountPercent": 38,
+  "duration": "1 Month",
+  "stock": 8,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": true,
+  "featured": true,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 111,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mvkpqkma00lpgqeh3s",
+  "silvexPriceUsd": 0.36
+ },
+ {
+  "id": "srv-silvex--0mvqom4dk00wzzexjbi",
+  "name": "Nordvpn 3M Account",
+  "shortCode": "N3",
+  "category": "vpn",
+  "categoryLabel": "VPN & Security",
+  "tagline": "📝 View Note — NordVPN Basic 3-Month Account",
+  "brandColor": "#0052FF",
+  "originalPrice": 403,
+  "dealPrice": 252,
+  "discountPercent": 37,
+  "duration": "3 Months",
+  "stock": 4,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": true,
+  "featured": true,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 171,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 3 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "3 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mvqom4dk00wzzexjbi",
+  "silvexPriceUsd": 2
+ },
+ {
+  "id": "srv-silvex--0mvquq8mx00w8tpqkum",
+  "name": "Notion Business 3M Link",
+  "shortCode": "NB",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "📊 Product Details — Notion Business (3 Months)",
+  "brandColor": "#000000",
+  "originalPrice": 162,
+  "dealPrice": 101,
+  "discountPercent": 38,
+  "duration": "3 Months",
+  "stock": 3,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": true,
+  "featured": true,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 204,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 3 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "3 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mvquq8mx00w8tpqkum",
+  "silvexPriceUsd": 0.8
+ },
+ {
+  "id": "srv-silvex--0mw1kn240006hyfdipu",
+  "name": "Slot - Canva Edu Pro (Invite)",
+  "shortCode": "SC",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "🎨 Canva Education Pro – Invite",
+  "brandColor": "#7D2AE8",
+  "originalPrice": 46,
+  "dealPrice": 29,
+  "discountPercent": 37,
+  "duration": "1 Month",
+  "stock": 999,
+  "stockStatus": "In Stock",
+  "instantDelivery": false,
+  "isPopular": true,
+  "featured": true,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 115,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Within 15-30m"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mw1kn240006hyfdipu",
+  "silvexPriceUsd": 0.2
+ },
+ {
+  "id": "srv-silvex--0mw1liamz00yfx6asov",
+  "name": "Slot - Microsoft 365 1 Year (FW)",
+  "shortCode": "SM",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "Slot Add Fam Microsoft 365 - 1 Year - Full Warranty",
+  "brandColor": "#0078D4",
+  "originalPrice": 1008,
+  "dealPrice": 630,
+  "discountPercent": 38,
+  "duration": "1 Year",
+  "stock": 999,
+  "stockStatus": "In Stock",
+  "instantDelivery": false,
+  "isPopular": false,
+  "featured": true,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 184,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Year with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Within 15-30m"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Year"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mw1liamz00yfx6asov",
+  "silvexPriceUsd": 5
+ },
+ {
+  "id": "srv-silvex--0mw1nn1t000vsptz2fi",
+  "name": "LinkedIn Business – 2 Month",
+  "shortCode": "LB",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "💼 LinkedIn Business Premium – 2 Months",
+  "brandColor": "#0A66C2",
+  "originalPrice": 80,
+  "dealPrice": 50,
+  "discountPercent": 38,
+  "duration": "2 Months",
+  "stock": 3,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": true,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 217,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 2 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "2 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mw1nn1t000vsptz2fi",
+  "silvexPriceUsd": 0.4
+ },
+ {
+  "id": "srv-silvex--0mw3kyou600857j0f2y",
+  "name": "Magic Patterns 12M – Starter Plan",
+  "shortCode": "MP",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "🎨 Magic Patterns – Starter Plan",
+  "brandColor": "#6366F1",
+  "originalPrice": 1008,
+  "dealPrice": 630,
+  "discountPercent": 38,
+  "duration": "1 Year",
+  "stock": 5,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": true,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 179,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Year with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Year"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mw3kyou600857j0f2y",
+  "silvexPriceUsd": 5
+ },
+ {
+  "id": "srv-silvex--0mw3l6vda00al07baxg",
+  "name": "Arize AI Pro – Yearly Plan",
+  "shortCode": "AA",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "🚀 Arize Pro – Yearly Plan",
+  "brandColor": "#6366F1",
+  "originalPrice": 806,
+  "dealPrice": 504,
+  "discountPercent": 37,
+  "duration": "1 Year",
+  "stock": 4,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": true,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 120,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Year with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Year"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mw3l6vda00al07baxg",
+  "silvexPriceUsd": 4
+ },
+ {
+  "id": "srv-silvex--0mw3l9ow6002ojiekdn",
+  "name": "Airtable Team Plan – Yearly",
+  "shortCode": "AT",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "📊 Airtable Team Plan – Yearly",
+  "brandColor": "#6366F1",
+  "originalPrice": 806,
+  "dealPrice": 504,
+  "discountPercent": 37,
+  "duration": "1 Year",
+  "stock": 2,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 182,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Year with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Year"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mw3l9ow6002ojiekdn",
+  "silvexPriceUsd": 4
+ },
+ {
+  "id": "srv-silvex--0mw3q14ia00nueolunl",
+  "name": "Crunchyroll Fan Links – 1 Month",
+  "shortCode": "CF",
+  "category": "entertainment",
+  "categoryLabel": "Entertainment & OTT",
+  "tagline": "📌 Crunchyroll Premium – 1 Month",
+  "brandColor": "#F47521",
+  "originalPrice": 46,
+  "dealPrice": 29,
+  "discountPercent": 37,
+  "duration": "1 Month",
+  "stock": 592,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 97,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mw3q14ia00nueolunl",
+  "silvexPriceUsd": 0.02
+ },
+ {
+  "id": "srv-silvex--0mw7vh5x700x8xunxy0",
+  "name": "Outlook Ready Mail",
+  "shortCode": "OR",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "📊 Product Description",
+  "brandColor": "#0078D4",
+  "originalPrice": 46,
+  "dealPrice": 29,
+  "discountPercent": 37,
+  "duration": "1 Month",
+  "stock": 1010,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 140,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mw7vh5x700x8xunxy0",
+  "silvexPriceUsd": 0.02
+ },
+ {
+  "id": "srv-silvex--0mwcd1r8w00nmivrlyw",
+  "name": "LinkedIn Career – 2 Months",
+  "shortCode": "LC",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "💼 LinkedIn Career Premium – 2 Months",
+  "brandColor": "#0A66C2",
+  "originalPrice": 80,
+  "dealPrice": 50,
+  "discountPercent": 38,
+  "duration": "2 Months",
+  "stock": 2,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 115,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 2 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "2 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwcd1r8w00nmivrlyw",
+  "silvexPriceUsd": 0.4
+ },
+ {
+  "id": "srv-silvex--0mwcd39c2001whxjx5f",
+  "name": "LinkedIn Sales Navigator Core – 2 Months",
+  "shortCode": "LS",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "💼 LinkedIn Sales Navigator Core – 2 Months",
+  "brandColor": "#0A66C2",
+  "originalPrice": 101,
+  "dealPrice": 63,
+  "discountPercent": 38,
+  "duration": "2 Months",
+  "stock": 25,
+  "stockStatus": "Out of Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 182,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 2 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "2 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwcd39c2001whxjx5f",
+  "silvexPriceUsd": 0.5
+ },
+ {
+  "id": "srv-silvex--0mwcpp7ne00l7tspx6l",
+  "name": "ElevenLabs Creator – 3 Months (Ready Account)",
+  "shortCode": "EC",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "🎙️ ElevenLabs Creator – 3 Months (Ready Account)",
+  "brandColor": "#1E293B",
+  "originalPrice": 1008,
+  "dealPrice": 630,
+  "discountPercent": 38,
+  "duration": "3 Months",
+  "stock": 2,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 138,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 3 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "3 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwcpp7ne00l7tspx6l",
+  "silvexPriceUsd": 5
+ },
+ {
+  "id": "srv-silvex--0mwlsv2ie00ui9da0lg",
+  "name": "Lovable Pro 100 Credits Account",
+  "shortCode": "LP",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "📝 Lovable Pro — 1-Month Account (100 Credits)",
+  "brandColor": "#8B5CF6",
+  "originalPrice": 525,
+  "dealPrice": 328,
+  "discountPercent": 38,
+  "duration": "1 Month",
+  "stock": 25,
+  "stockStatus": "Out of Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 80,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwlsv2ie00ui9da0lg",
+  "silvexPriceUsd": 2.6
+ },
+ {
+  "id": "srv-silvex--0mwlypp8t00jdvlehxn",
+  "name": "Bolt.new Pro — 1M Account",
+  "shortCode": "BN",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "📝 Bolt.new Pro — 1 Month Account",
+  "brandColor": "#8B5CF6",
+  "originalPrice": 181,
+  "dealPrice": 113,
+  "discountPercent": 38,
+  "duration": "1 Month",
+  "stock": 25,
+  "stockStatus": "Out of Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 225,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwlypp8t00jdvlehxn",
+  "silvexPriceUsd": 0.9
+ },
+ {
+  "id": "srv-silvex--0mwp6ia4o00xtc2fy6y",
+  "name": "Duolingo Super 12M",
+  "shortCode": "DS",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "📋 Terms of Service",
+  "brandColor": "#58CC02",
+  "originalPrice": 70,
+  "dealPrice": 44,
+  "discountPercent": 37,
+  "duration": "1 Year",
+  "stock": 55,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 205,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Year with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Year"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwp6ia4o00xtc2fy6y",
+  "silvexPriceUsd": 0.35
+ },
+ {
+  "id": "srv-silvex--0mwp6lnab00it2zixmy",
+  "name": "Linear Business 6M Accounts",
+  "shortCode": "LB",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "📊 Linear Business – 6 Months Access",
+  "brandColor": "#6366F1",
+  "originalPrice": 605,
+  "dealPrice": 378,
+  "discountPercent": 38,
+  "duration": "6 Months",
+  "stock": 25,
+  "stockStatus": "Out of Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 171,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 6 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "6 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwp6lnab00it2zixmy",
+  "silvexPriceUsd": 3
+ },
+ {
+  "id": "srv-silvex--0mwp6rqqt00v1545mmh",
+  "name": "Mobbin Pro 1 Year",
+  "shortCode": "MP",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "📋 Product Description ────────────── ",
+  "brandColor": "#6366F1",
+  "originalPrice": 1008,
+  "dealPrice": 630,
+  "discountPercent": 38,
+  "duration": "1 Year",
+  "stock": 25,
+  "stockStatus": "Out of Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 96,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Year with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Year"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwp6rqqt00v1545mmh",
+  "silvexPriceUsd": 5
+ },
+ {
+  "id": "srv-silvex--0mwqhjuls00is6azxxs",
+  "name": "Gaana Plus 3M",
+  "shortCode": "GP",
+  "category": "music",
+  "categoryLabel": "Music & Audio",
+  "tagline": "🎵 Gaana Plus – 3 Months Activation Instructions",
+  "brandColor": "#6366F1",
+  "originalPrice": 46,
+  "dealPrice": 29,
+  "discountPercent": 37,
+  "duration": "3 Months",
+  "stock": 19,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 138,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 3 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "3 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwqhjuls00is6azxxs",
+  "silvexPriceUsd": 0.04
+ },
+ {
+  "id": "srv-silvex--0mwqpxv7e00tnkar39g",
+  "name": "Apple Music 5M",
+  "shortCode": "AM",
+  "category": "music",
+  "categoryLabel": "Music & Audio",
+  "tagline": "🎧 Apple Music – 5 Months Activation Link",
+  "brandColor": "#FA243C",
+  "originalPrice": 46,
+  "dealPrice": 29,
+  "discountPercent": 37,
+  "duration": "5 Months",
+  "stock": 9,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 146,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 5 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "5 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwqpxv7e00tnkar39g",
+  "silvexPriceUsd": 0.23
+ },
+ {
+  "id": "srv-silvex--0mwqqcswj00fzke46k9",
+  "name": "Adobe Express 12M — NW",
+  "shortCode": "AE",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "✅ Adobe account required (new or existing).",
+  "brandColor": "#FF0000",
+  "originalPrice": 50,
+  "dealPrice": 31,
+  "discountPercent": 38,
+  "duration": "1 Year",
+  "stock": 59,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 161,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Year with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Year"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwqqcswj00fzke46k9",
+  "silvexPriceUsd": 0.25
+ },
+ {
+  "id": "srv-silvex--0mwqrmhm1008z1bm56z",
+  "name": "Windows 11 Pro Retail Key (Global)",
+  "shortCode": "W1",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "Windows 11 Pro - Retail Key (Global)",
+  "brandColor": "#0078D4",
+  "originalPrice": 403,
+  "dealPrice": 252,
+  "discountPercent": 37,
+  "duration": "1 Month",
+  "stock": 10,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 201,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwqrmhm1008z1bm56z",
+  "silvexPriceUsd": 2
+ },
+ {
+  "id": "srv-silvex--0mwrfyoro0084n8xmgs",
+  "name": "Edu Mail (Outlook Login)",
+  "shortCode": "EM",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "📧 Edu Mail (Outlook Login)",
+  "brandColor": "#0078D4",
+  "originalPrice": 202,
+  "dealPrice": 126,
+  "discountPercent": 38,
+  "duration": "1 Month",
+  "stock": 7,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 95,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwrfyoro0084n8xmgs",
+  "silvexPriceUsd": 1
+ },
+ {
+  "id": "srv-silvex--0mwrjwrhr003o2rasuc",
+  "name": "100$ API Claude Credits 30D",
+  "shortCode": "1A",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "✅ 100% genuine Claude API",
+  "brandColor": "#D97706",
+  "originalPrice": 302,
+  "dealPrice": 189,
+  "discountPercent": 37,
+  "duration": "3 Months",
+  "stock": 9,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 93,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 3 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "3 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwrjwrhr003o2rasuc",
+  "silvexPriceUsd": 1.5
+ },
+ {
+  "id": "srv-silvex--0mwrt5s8h002grsyasc",
+  "name": "Chatgpt Plus 1 Month (W25D)",
+  "shortCode": "CP",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "📝 Discription:",
+  "brandColor": "#10A37F",
+  "originalPrice": 1613,
+  "dealPrice": 1008,
+  "discountPercent": 38,
+  "duration": "1 Month",
+  "stock": 25,
+  "stockStatus": "Out of Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 116,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwrt5s8h002grsyasc",
+  "silvexPriceUsd": 8
+ },
+ {
+  "id": "srv-silvex--0mwruhh0800i4uii0lx",
+  "name": "Copilot Premium 1M (FW)",
+  "shortCode": "CP",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "Copilot Premium 1 Month - Full warranty",
+  "brandColor": "#0078D4",
+  "originalPrice": 302,
+  "dealPrice": 189,
+  "discountPercent": 37,
+  "duration": "1 Month",
+  "stock": 2,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 220,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwruhh0800i4uii0lx",
+  "silvexPriceUsd": 1.5
+ },
+ {
+  "id": "srv-silvex--0mws1bq3h00pxpsnlro",
+  "name": "Pocket FM Premium — 3 Months",
+  "shortCode": "PF",
+  "category": "entertainment",
+  "categoryLabel": "Entertainment & OTT",
+  "tagline": "🎧 Pocket FM Premium — 3 Months",
+  "brandColor": "#6366F1",
+  "originalPrice": 50,
+  "dealPrice": 31,
+  "discountPercent": 38,
+  "duration": "3 Months",
+  "stock": 19,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 186,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 3 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "3 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mws1bq3h00pxpsnlro",
+  "silvexPriceUsd": 0.25
+ },
+ {
+  "id": "srv-silvex--0mws42c4a00qxgrk2nm",
+  "name": "Muse AI Account - 2 Billion Tokens (NW)",
+  "shortCode": "MA",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "HOW TO LOG IN: https://drive.google.com/file/d/1v95Q95v2jB8LkWLwQlw3WTwO7U3Ma2d4/view?usp=drivesdk",
+  "brandColor": "#6366F1",
+  "originalPrice": 50,
+  "dealPrice": 31,
+  "discountPercent": 38,
+  "duration": "1 Month",
+  "stock": 25,
+  "stockStatus": "Out of Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 132,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mws42c4a00qxgrk2nm",
+  "silvexPriceUsd": 0.25
+ },
+ {
+  "id": "srv-silvex--0mwsyguf300zarwpw7u",
+  "name": "Canva Pro Lite Link 1 Year",
+  "shortCode": "CP",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "🎨 Canva Pro Lite – 1 Year Subscription",
+  "brandColor": "#7D2AE8",
+  "originalPrice": 101,
+  "dealPrice": 63,
+  "discountPercent": 38,
+  "duration": "1 Year",
+  "stock": 5,
+  "stockStatus": "In Stock",
+  "instantDelivery": true,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 171,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Year with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Instant within 60s"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Year"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "-0mwsyguf300zarwpw7u",
+  "silvexPriceUsd": 0.5
+ },
+ {
+  "id": "srv-silvex-api_qamify_142",
+  "name": "Gemini Plus 6M Links (No Card Required)",
+  "shortCode": "GP",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "💎 GEMINI PLUS – 6 MONTHS REDEEM LINK 💎",
+  "brandColor": "#4F46E5",
+  "originalPrice": 110,
+  "dealPrice": 69,
+  "discountPercent": 37,
+  "duration": "6 Months",
+  "stock": 316,
+  "stockStatus": "In Stock",
+  "instantDelivery": false,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 95,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 6 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Within 15-30m"
+   },
+   {
+    "label": "Validity",
+    "value": "6 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "api_qamify_142",
+  "silvexPriceUsd": 0.55
+ },
+ {
+  "id": "srv-silvex-api_qamify_151",
+  "name": "Grok Plus + Cursor 1 Month",
+  "shortCode": "GP",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "🤖 GROK PLUS & CURSOR – PRIVATE ACCOUNT 🔥",
+  "brandColor": "#6366F1",
+  "originalPrice": 1208,
+  "dealPrice": 755,
+  "discountPercent": 38,
+  "duration": "1 Month",
+  "stock": 25,
+  "stockStatus": "Out of Stock",
+  "instantDelivery": false,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 148,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Within 15-30m"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "api_qamify_151",
+  "silvexPriceUsd": 5.99
+ },
+ {
+  "id": "srv-silvex-api_qamify_167",
+  "name": "Codex Student 2500 Credits 100$ 12M",
+  "shortCode": "CS",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "💎 CODEX STUDENT OFFER – 12 MONTHS 🚀",
+  "brandColor": "#6366F1",
+  "originalPrice": 2016,
+  "dealPrice": 1260,
+  "discountPercent": 38,
+  "duration": "1 Year",
+  "stock": 25,
+  "stockStatus": "Out of Stock",
+  "instantDelivery": false,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 189,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Year with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Within 15-30m"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Year"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "api_qamify_167",
+  "silvexPriceUsd": 10
+ },
+ {
+  "id": "srv-silvex-api_qamify_169",
+  "name": "Autodesk Admin Panel 250 Invites 1 Yr",
+  "shortCode": "AA",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "🚀 Autodesk Admin Panel | 250 User Invites",
+  "brandColor": "#6366F1",
+  "originalPrice": 806,
+  "dealPrice": 504,
+  "discountPercent": 37,
+  "duration": "1 Year",
+  "stock": 9,
+  "stockStatus": "In Stock",
+  "instantDelivery": false,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 126,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Year with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Within 15-30m"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Year"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "api_qamify_169",
+  "silvexPriceUsd": 4
+ },
+ {
+  "id": "srv-silvex-api_qamify_170",
+  "name": "500$ API Claude - 30 Days",
+  "shortCode": "5A",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "🤶 $500 Claude API Credits | 30 Days",
+  "brandColor": "#D97706",
+  "originalPrice": 1210,
+  "dealPrice": 756,
+  "discountPercent": 38,
+  "duration": "3 Months",
+  "stock": 25,
+  "stockStatus": "Out of Stock",
+  "instantDelivery": false,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 139,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 3 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Within 15-30m"
+   },
+   {
+    "label": "Validity",
+    "value": "3 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "api_qamify_170",
+  "silvexPriceUsd": 6
+ },
+ {
+  "id": "srv-silvex-api_qamify_171",
+  "name": "CDK Gemini Pro 3M",
+  "shortCode": "CG",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "🤖 CDK Gemini Pro 3M (No Card Required)",
+  "brandColor": "#4F46E5",
+  "originalPrice": 544,
+  "dealPrice": 340,
+  "discountPercent": 38,
+  "duration": "3 Months",
+  "stock": 27,
+  "stockStatus": "In Stock",
+  "instantDelivery": false,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 138,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 3 Months with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Within 15-30m"
+   },
+   {
+    "label": "Validity",
+    "value": "3 Months"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "api_qamify_171",
+  "silvexPriceUsd": 2.7
+ },
+ {
+  "id": "srv-silvex-api_qamify_172",
+  "name": "CDK Gemini Pro Student 12M",
+  "shortCode": "CG",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "🤖 CDK Gemini Pro Student 12M",
+  "brandColor": "#4F46E5",
+  "originalPrice": 403,
+  "dealPrice": 252,
+  "discountPercent": 37,
+  "duration": "1 Year",
+  "stock": 120,
+  "stockStatus": "In Stock",
+  "instantDelivery": false,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 206,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Year with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Within 15-30m"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Year"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "api_qamify_172",
+  "silvexPriceUsd": 2
+ },
+ {
+  "id": "srv-silvex-api_qamify_179",
+  "name": "Capcut Team 1M 500 credits",
+  "shortCode": "CT",
+  "category": "ai",
+  "categoryLabel": "AI & Productivity",
+  "tagline": "│ 🔐 Login Limit: 1 mobile📱 + 1 laptop 💻 only.",
+  "brandColor": "#6366F1",
+  "originalPrice": 333,
+  "dealPrice": 208,
+  "discountPercent": 38,
+  "duration": "1 Month",
+  "stock": 30,
+  "stockStatus": "In Stock",
+  "instantDelivery": false,
+  "isPopular": false,
+  "featured": false,
+  "demoAvailable": false,
+  "rating": 4.9,
+  "reviewsCount": 98,
+  "replacementPolicy": "Instant replacement warranty via Averon Deals & Silvex AI Reseller.",
+  "terms": "Follow service rules. Strictly valid for 1 Month with full warranty.",
+  "specs": [
+   {
+    "label": "Delivery",
+    "value": "Within 15-30m"
+   },
+   {
+    "label": "Validity",
+    "value": "1 Month"
+   },
+   {
+    "label": "Warranty",
+    "value": "Full Warranty Included"
+   },
+   {
+    "label": "Provider",
+    "value": "Silvex AI Reseller"
+   }
+  ],
+  "silvexProductId": "api_qamify_179",
+  "silvexPriceUsd": 1.65
+ }
+]
